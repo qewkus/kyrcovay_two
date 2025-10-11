@@ -1,0 +1,58 @@
+from abc import ABC, abstractmethod
+
+import requests
+
+
+class AbstractGetApi(ABC):
+
+    def __init__(self):
+        pass
+
+    @abstractmethod
+    def get_api(self):
+        pass
+
+    @abstractmethod
+    def get_vacancy_from_api(self, keyword):
+        pass
+
+class GetApiHH(AbstractGetApi):
+
+    def __init__(self):
+        self.__url = 'https://api.hh.ru/vacancies'
+        self.__headers = {'User-Agent': 'HH-User-Agent'}
+        self.__params = {'text': '', 'page': 0, 'per_page': 100}
+        self.__vacancies = []
+        super().__init__()
+
+    def __get_api(self):
+        try:
+            response = requests.get(self.__url, headers=self.__headers, params=self.__params)
+            response.raise_for_status()
+            return response.json()
+        except requests.exceptions.RequestException as e:
+            print(f"Ошибка: {e}")
+            return []
+
+    def get_api(self):
+        return self.__get_api()
+
+    def get_vacancy_from_api(self, keyword):
+        self.__params['text'] = keyword
+        self.__params['page'] = 0
+        while self.__params.get('page') != 20:
+            data = self.__get_api()
+            if not data or "items" not in data:
+                break
+            filter_vacancys = [item for item in data.get("items") if keyword.lower() in item["name"].lower()]
+            self.__vacancies.extend(filter_vacancys)
+            self.__params['page'] += 1
+        return self.__vacancies
+
+
+if __name__ == '__main__':
+
+    parser = GetApiHH()
+    keyword = "Тестировщик"
+    vacancys = parser.get_vacancy_from_api(keyword)
+    print(vacancys)
