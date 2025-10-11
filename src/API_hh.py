@@ -4,6 +4,9 @@ import requests
 
 
 class AbstractGetApi(ABC):
+    """
+        Класс для подключения к Api и получения информации
+    """
 
     def __init__(self):
         pass
@@ -17,6 +20,10 @@ class AbstractGetApi(ABC):
         pass
 
 class GetApiHH(AbstractGetApi):
+    """
+        Класс для подключения к API HH.ru и получения данных вакансий,
+        отфильтрованных по ключу.
+    """
 
     def __init__(self):
         self.__url = 'https://api.hh.ru/vacancies'
