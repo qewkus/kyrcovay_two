@@ -3,5 +3,1083 @@
         "name": "Python Developer",
         "url": "https://hh.ru/vacancy/123",
         "salary_from": 120000
+    },
+    {
+        "name": "Python-разработчик",
+        "description": "Знание <highlighttext>Python</highlighttext>. Условия: Опыт работы с: Backend фреймворками FastAPI/Django, реляционными базами данных, HTTP запросами, системы контроля версий Git. ",
+        "url": "https://hh.ru/vacancy/126476197",
+        "salary_from": 0,
+        "salary_to": 0
+    },
+    {
+        "name": "Python Backend разработчик",
+        "description": null,
+        "url": "https://hh.ru/vacancy/126210766",
+        "salary_from": 30000,
+        "salary_to": 40000
+    },
+    {
+        "name": "Junior Python Developer",
+        "description": "опыт работы в разработке от 1 года. - Знание <highlighttext>Python</highlighttext> и соответствующих фреймворков. - Знакомство с системами контроля версий ( Git GitHub/GitLab). - ",
+        "url": "https://hh.ru/vacancy/126362243",
+        "salary_from": 30000,
+        "salary_to": 45000
+    },
+    {
+        "name": "Стажер Python разработчик",
+        "description": "Владеешь <highlighttext>Python</highlighttext>. Базово владеешь FastAPI, PostgreSQL и SQLAlchemy. Понимаешь, как работает асинхронность в <highlighttext>python</highlighttext>. Обладаешь навыками работы с Git и...",
+        "url": "https://hh.ru/vacancy/126530861",
+        "salary_from": 0,
+        "salary_to": 0
+    },
+    {
+        "name": "Middle/Middle+ backend developer (python)",
+        "description": "Proven Experience: Minimum 3+ years in <highlighttext>Python</highlighttext> web development. Fework Expertise: Strong experience with Django (>=5.1.1) and...",
+        "url": "https://hh.ru/vacancy/126364821",
+        "salary_from": 15000000,
+        "salary_to": 20000000
+    },
+    {
+        "name": "Python-разработчик",
+        "description": "Гибкое начало рабочего дня и современные подходы к организации workflow. — Опыт разработки на <highlighttext>Python</highlighttext> с использованием Django, Django Rest Framework...",
+        "url": "https://hh.ru/vacancy/126465660",
+        "salary_from": 100000,
+        "salary_to": 0
+    },
+    {
+        "name": "Middle Backed Python разработчик",
+        "description": "Опыт разработки на <highlighttext>Python</highlighttext> от 2–3 лет, уверенное знание языка и его экосистемы. Уверенное владение Django, Django Rest Framework...",
+        "url": "https://hh.ru/vacancy/125538232",
+        "salary_from": 0,
+        "salary_to": 0
+    },
+    {
+        "name": "Младший специалист по разработке мобильных платформ (Python)",
+        "description": "Владение инструментами для разработки и развертывания веб-приложений (<highlighttext>Python</highlighttext>, Django, Linux, PostgreSQL, JSON). Будет плюсом: Навыки работы с популярными фреймворками...",
+        "url": "https://hh.ru/vacancy/126479383",
+        "salary_from": 0,
+        "salary_to": 693000
+    },
+    {
+        "name": "Python-разработчик (junior)",
+        "description": "Базовые знания языка <highlighttext>Python</highlighttext> 3. Понимание принципов ООП (объектно-ориентированного программирования). Понимание или опыт работы с Git. Умение писать чистый...",
+        "url": "https://hh.ru/vacancy/126258018",
+        "salary_from": 0,
+        "salary_to": 0
+    },
+    {
+        "name": "Python Developer (Senior)",
+        "description": "Опыт в роли Backend-разработчика от 4-х лет. Отличное знание <highlighttext>Python</highlighttext> (FastAPI/asyncio). Опыт проектирования и поддержки бэкенд-сервисов...",
+        "url": "https://hh.ru/vacancy/126360271",
+        "salary_from": 0,
+        "salary_to": 0
+    },
+    {
+        "name": "Разработчик Python middle",
+        "description": "<highlighttext>Python</highlighttext> 3, Flask, Flask-SocketIO, Flask-CORS. Уверенное владение <highlighttext>Python</highlighttext> 3, опыт создания продакшн-сервисов. Будет плюсом: опыт с Modbus...",
+        "url": "https://hh.ru/vacancy/126302358",
+        "salary_from": 190000,
+        "salary_to": 210000
+    },
+    {
+        "name": "Python Backend разработчик",
+        "description": "Высшее техническое образование (незаконченное высшее). Знание <highlighttext>Python</highlighttext>,FastAPI, Django, DRF‚ PostgreSQL, redis, Docker. Уверенная работа с git. От 1 года...",
+        "url": "https://hh.ru/vacancy/126509779",
+        "salary_from": 80000,
+        "salary_to": 130000
+    },
+    {
+        "name": "Программист Python",
+        "description": "Базовый <highlighttext>Python</highlighttext> и принципы ООП. Понимание клиент‑серверной архитектуры и HTTP. Навыки SQL на базовом уровне. Знание основ одного из...",
+        "url": "https://hh.ru/vacancy/126409189",
+        "salary_from": 120000,
+        "salary_to": 160000
+    },
+    {
+        "name": "Python-разработчик (Junior)",
+        "description": "<highlighttext>Python</highlighttext> 3: уверенные знания, умение писать чистый и читаемый код. Основы REST API (FastAPI/Flask) и SQL (PostgreSQL). ",
+        "url": "https://hh.ru/vacancy/125305559",
+        "salary_from": 0,
+        "salary_to": 0
+    },
+    {
+        "name": "Junior\\Middle Backend Python разработчик (FastAPI)",
+        "description": "Уверенное знание <highlighttext>Python</highlighttext>. Опыт работы с FastAPI (подойдут pet-проекты или учебные). Знание Async <highlighttext>Python</highlighttext> (async/await). Опыт работы с...",
+        "url": "https://hh.ru/vacancy/126443956",
+        "salary_from": 50000,
+        "salary_to": 70000
+    },
+    {
+        "name": "Middle Python разработчик в аутстаф направление",
+        "description": "Уверенные знания <highlighttext>Python</highlighttext> и понимание принципов асинхронного программирования. Опыт работы с фреймворками (Django, FastAPI). Навыки проектирования и оптимизации SQL-запросов...",
+        "url": "https://hh.ru/vacancy/125505427",
+        "salary_from": 0,
+        "salary_to": 260000
+    },
+    {
+        "name": "Python-разработчик в Спецпроекты",
+        "description": "От 3 лет коммерческого опыта с <highlighttext>Python</highlighttext>, asyncio и хотя бы одним из фреймворков: aiohttp, FastAPI или Litestar. ",
+        "url": "https://hh.ru/vacancy/126527796",
+        "salary_from": 0,
+        "salary_to": 0
+    },
+    {
+        "name": "Программист Python / Разработчик Python",
+        "description": "Знание django, drf, flask, fastapi, sqlalchemy. Опыт работы с git. Опыт работы с СУБД PostgreSQL, MySQL, MSSQL и умение писать...",
+        "url": "https://hh.ru/vacancy/126463410",
+        "salary_from": 0,
+        "salary_to": 0
+    },
+    {
+        "name": "Junior Python разработчик (Telegram-боты, автоматизация, AI-инструменты)",
+        "description": "0.5–2 года опыта или собственные небольшие пет-проекты. Уверенный <highlighttext>Python</highlighttext>. Базовый JavaScript (желательно TypeScript). Опыт с Telegram-ботами...",
+        "url": "https://hh.ru/vacancy/126477896",
+        "salary_from": 0,
+        "salary_to": 0
+    },
+    {
+        "name": "Python-разработчик (Middle/Middle+)",
+        "description": "Опыт работы в роли разработчика по всем перечисленным направлениям от 5 лет, в период с 2017 г. по настоящее время...",
+        "url": "https://hh.ru/vacancy/126487128",
+        "salary_from": 0,
+        "salary_to": 240000
+    },
+    {
+        "name": "Python Developer",
+        "description": "Опыт разработки клиент серверных приложений. Опыт оптимизации логики приложений, рефакторинг кода. Хорошее понимание архитектуры ПО (клиент-серверная, монолит, микросервисы). ",
+        "url": "https://hh.ru/vacancy/126392811",
+        "salary_from": 180000,
+        "salary_to": 220000
+    },
+    {
+        "name": "Разработчик Python в IT-компанию",
+        "description": "Ты должен знать: ️ React (Базовые корректировки на основе примеров). ️ Любишь предлагать крутые идеи. Не знаешь ответственности. А дальше будешь расти...",
+        "url": "https://hh.ru/vacancy/126383735",
+        "salary_from": 25000,
+        "salary_to": 50000
+    },
+    {
+        "name": "Python-разработчик",
+        "description": "...<highlighttext>Python</highlighttext>. Опыт взаимодействия с командами Frontend разработки, аналитики и тестирования. Желательно опыт работы с Celery. Глубокие знания языка программирования <highlighttext>Python</highlighttext>. ",
+        "url": "https://hh.ru/vacancy/126307741",
+        "salary_from": 0,
+        "salary_to": 200000
+    },
+    {
+        "name": "Middle Python developer",
+        "description": "Понимать бизнес-логику. Знание <highlighttext>Python</highlighttext> 3, понимание его сильных и слабых сторон. Опыт работы с брокерами сообщений. Понимание и опыт...",
+        "url": "https://hh.ru/vacancy/126529492",
+        "salary_from": 0,
+        "salary_to": 0
+    },
+    {
+        "name": "Стажёр-разработчик (Python, ИИ-разработка)",
+        "description": "Знание и базовый опыт работы с библиотеками и фреймворками <highlighttext>Python</highlighttext>. Будет плюсом опыт работы с PHP и знание Laravel, Slim. ",
+        "url": "https://hh.ru/vacancy/126526586",
+        "salary_from": 300,
+        "salary_to": 700
+    },
+    {
+        "name": "Python-разработчик (Python-developer)",
+        "description": "Уверенные навыки написания кода на <highlighttext>Python</highlighttext>. - Знание REST API и одного из популярных веб-фреймворков (Django, FastAPI). - Опыт работы с...",
+        "url": "https://hh.ru/vacancy/126260776",
+        "salary_from": 70000,
+        "salary_to": 0
+    },
+    {
+        "name": "Junior Python Developer / Младший backend разработчик",
+        "description": "Коммерческий опыт разработки ~ 1 год. Хорошее знание <highlighttext>Python</highlighttext>, его инфраструктуры и встроенных библиотек. Знание как минимум одного популярного веб-фреймворка. ",
+        "url": "https://hh.ru/vacancy/126520273",
+        "salary_from": 0,
+        "salary_to": 0
+    },
+    {
+        "name": "Python-разработчик",
+        "description": "Опыт создания приложений для финансовой сферы. Опыт разработки на <highlighttext>Python</highlighttext> от 2 лет. Уверенное знание XML, желателен опыт работы с...",
+        "url": "https://hh.ru/vacancy/126481539",
+        "salary_from": 150000,
+        "salary_to": 200000
+    },
+    {
+        "name": "Python Developer",
+        "description": "д.);или просто ведёшь себя как человек, который сбежал оттуда и теперь строишь свой AI-стартап. Знаешь <highlighttext>Python</highlighttext>. ",
+        "url": "https://hh.ru/vacancy/126209046",
+        "salary_from": 0,
+        "salary_to": 0
+    },
+    {
+        "name": "Разработчик python",
+        "description": "Уверенные знания <highlighttext>Python</highlighttext>, фреймворков Django и/или FastAPI. Опыт работы с базами данных (PostgreSQL) и ORM (SQLAlchemy или Django ORM). ",
+        "url": "https://hh.ru/vacancy/126413281",
+        "salary_from": 0,
+        "salary_to": 180000
+    },
+    {
+        "name": "Python Developer",
+        "description": "Хорошее знание фреймворков FastAPI. Хорошее знание SQL. Понимание принципов ООП (SOLID, DRY, KISS). Уверенный уровень владения Git и командной строки. ",
+        "url": "https://hh.ru/vacancy/125933323",
+        "salary_from": 130000,
+        "salary_to": 0
+    },
+    {
+        "name": "Backend senior/team lead (Python)",
+        "description": "Отличное знание <highlighttext>Python</highlighttext> 3, понимание асинхронного программирования. Опыт разработки производительных REST API на FastAPI. Понимание принципов работы и опыт интеграции...",
+        "url": "https://hh.ru/vacancy/124357534",
+        "salary_from": 0,
+        "salary_to": 0
+    },
+    {
+        "name": "Python Backend Developer",
+        "description": "Языки и фреймворки: <highlighttext>Python</highlighttext> (FastAPI, Django). Базы данных: MySQL. Инфраструктура: Docker, CI/CD. Инструменты для работы: Git, Jira, Notion, Slack. ",
+        "url": "https://hh.ru/vacancy/126315707",
+        "salary_from": 0,
+        "salary_to": 0
+    },
+    {
+        "name": "Backend-разработчик python",
+        "description": "Опыт разработки на <highlighttext>Python</highlighttext> с использованием Django и Django REST Framework от 2-х лет коммерческого опыта (чисто pet-проекты...",
+        "url": "https://hh.ru/vacancy/126393724",
+        "salary_from": 2000,
+        "salary_to": 3000
+    },
+    {
+        "name": "Backend-разработчик (Python)",
+        "description": "Образование: высшее. Уверенное владение <highlighttext>Python</highlighttext> 3.x. Понимание принципов микросервисной архитектуры. Понимание принципов асинхронного программирования. Опыт работы с FastAPI (предпочтительно...",
+        "url": "https://hh.ru/vacancy/126464556",
+        "salary_from": 260200,
+        "salary_to": 306100
+    },
+    {
+        "name": "Backend-разработчик (Python)",
+        "description": "Что нужно уметь, знать, какими навыками обладать: Опыт коммерческой разработки на <highlighttext>Python</highlighttext> от 2 лет. Опыт работы с aiohttp / fastapi. ",
+        "url": "https://hh.ru/vacancy/126383123",
+        "salary_from": 150000,
+        "salary_to": 180000
+    },
+    {
+        "name": "Junior Python Developer (AI tools)",
+        "description": "Английский: B2 и выше. Знание популярных библиотек <highlighttext>Python</highlighttext> (Pandas, NumPy, Matplotlib, Requests). Опыт работы с облачными платформами (AWS, Azure...",
+        "url": "https://hh.ru/vacancy/126308118",
+        "salary_from": 0,
+        "salary_to": 0
+    },
+    {
+        "name": "Python-разработчик",
+        "description": "Глубокое знание <highlighttext>Python</highlighttext> 3.x и асинхронного программирования. Опыт построения ETL/ELT пайплайнов и работы с данными (Pandas, NumPy). ",
+        "url": "https://hh.ru/vacancy/126102453",
+        "salary_from": 0,
+        "salary_to": 0
+    },
+    {
+        "name": "Python-разработчик",
+        "description": "Опыт работы на позиции Backend-разработчика на <highlighttext>Python</highlighttext> от 4-х лет. Отличные знания <highlighttext>Python</highlighttext> и Django. Понимание принципов асинхронного...",
+        "url": "https://hh.ru/vacancy/126272979",
+        "salary_from": 0,
+        "salary_to": 0
+    },
+    {
+        "name": "Python-разработчик",
+        "description": "Опыт работы с MLFlow (или любым другим open source решением, где бук на <highlighttext>python</highlighttext>). Опыт работы с Docker и k...",
+        "url": "https://hh.ru/vacancy/126521598",
+        "salary_from": 0,
+        "salary_to": 0
+    },
+    {
+        "name": "Python-разработчик",
+        "description": "Умение проектировать и реализовывать решения на микросервисной архитектуре. — Опыт реализации высоконагруженных микросервисов. Опыт работы с vLLM. Опыт работы с провайдером...",
+        "url": "https://hh.ru/vacancy/125655660",
+        "salary_from": 0,
+        "salary_to": 0
+    },
+    {
+        "name": "Python-разработчик",
+        "description": "Базовые: Глубокое знание <highlighttext>Python</highlighttext> 3.11+, уверенное понимание алгоритмов и структур данных. Фреймворки и БД: Опыт работы с современными...",
+        "url": "https://hh.ru/vacancy/125672281",
+        "salary_from": 0,
+        "salary_to": 0
+    },
+    {
+        "name": "Разработчик Python",
+        "description": "Знание синтаксиса, алгоритмов, принципов, основных библиотек, типов данных языка <highlighttext>Python</highlighttext>. Умение разбираться с чужим кодом. Понимание и опыт работы со...",
+        "url": "https://hh.ru/vacancy/126348544",
+        "salary_from": 0,
+        "salary_to": 0
+    },
+    {
+        "name": "Middle Python разработчик",
+        "description": "Мы ожидаем, что у тебя есть опыт коммерческой разработки на <highlighttext>Python</highlighttext> 3 от 3-х лет, а также: Опыт работы...",
+        "url": "https://hh.ru/vacancy/126468137",
+        "salary_from": 0,
+        "salary_to": 0
+    },
+    {
+        "name": "Стажер-разработчик (Python)",
+        "description": "<highlighttext>Python</highlighttext>. Django, DRF, SQL, CSS, HTML. Желателен опыт работы.",
+        "url": "https://hh.ru/vacancy/125602176",
+        "salary_from": 2300,
+        "salary_to": 0
+    },
+    {
+        "name": "Стажёр backend-разработчик (Python / Node.js + LLM)",
+        "description": "Использование AI-код-ассистентов (Cursor, Copilot и аналоги) в повседневной работе. Знание <highlighttext>Python</highlighttext> и/или Node.js. Опыт работы в Linux...",
+        "url": "https://hh.ru/vacancy/125821518",
+        "salary_from": 0,
+        "salary_to": 80000
+    },
+    {
+        "name": "Senior Python Developer",
+        "description": "5+ years of experience as a software engineer. Proficiency in <highlighttext>Python</highlighttext>. Familiarity with <highlighttext>Python</highlighttext> web frameworks, ideally FastAPI and...",
+        "url": "https://hh.ru/vacancy/126205691",
+        "salary_from": 0,
+        "salary_to": 0
+    },
+    {
+        "name": "Python-разработчик",
+        "description": "Что ты будешь делать: Разбираешься в Docker, Git и базовой архитектуре микросервисов. Простая и честная коммуникация — без лишнего менеджерства.",
+        "url": "https://hh.ru/vacancy/126313388",
+        "salary_from": 0,
+        "salary_to": 200000
+    },
+    {
+        "name": "Backend-разработчик (Python)",
+        "description": "2+ года опыта разработки на <highlighttext>Python</highlighttext>. Уверенное владение <highlighttext>Python</highlighttext> + FastAPI. Опыт использования ORM для взаимодействия с БД, написание...",
+        "url": "https://hh.ru/vacancy/125955065",
+        "salary_from": 0,
+        "salary_to": 0
+    },
+    {
+        "name": "Middle Python backend разработчик",
+        "description": "Хотим увидеть: - Опыт коммерческой разработки на <highlighttext>python</highlighttext> от 3 лет. - Опыт работы с FastAPI. - Опыт с Highload и распределёнными системами. - ",
+        "url": "https://hh.ru/vacancy/126408262",
+        "salary_from": 180000,
+        "salary_to": 250000
+    },
+    {
+        "name": "Python Developer / Backend (Junior)",
+        "description": "Опыт работы в Backend разработке на <highlighttext>Python</highlighttext> от 1 года. Знание FastAPI, PostgreSQL, Redis, Flask.",
+        "url": "https://hh.ru/vacancy/126122414",
+        "salary_from": 50000,
+        "salary_to": 60000
+    },
+    {
+        "name": "Python-разработчик в команду Инфраструктуры",
+        "description": "Опыт в <highlighttext>python</highlighttext> backend разработке от 2-х лет. Опыт работы в команде (gitflow или trunk based, code review, linting...",
+        "url": "https://hh.ru/vacancy/126496619",
+        "salary_from": 0,
+        "salary_to": 0
+    },
+    {
+        "name": "Python Developer",
+        "description": "3+ лет коммерческой разработки на <highlighttext>Python</highlighttext> (асинхронка, продакшн-опыт). Опыт работы с FastAPI, SQLAlchemy 2.0 (async), PostgreSQL. ",
+        "url": "https://hh.ru/vacancy/126523657",
+        "salary_from": 0,
+        "salary_to": 0
+    },
+    {
+        "name": "Python developer",
+        "description": "Знание <highlighttext>Python</highlighttext>. Понимание ООП. Знание CI/CD. Умение работать с чужим кодом. Понимание работы <highlighttext>Python</highlighttext> и умение использовать различные типы...",
+        "url": "https://hh.ru/vacancy/125587889",
+        "salary_from": 200000,
+        "salary_to": 0
+    },
+    {
+        "name": "Python Developer (FastAPI, Microservices)",
+        "description": "Solid experience with <highlighttext>Python</highlighttext>, especially with FastAPI. Hands-on experience with microservice architectures. Experience with Celery (or similar task queues...",
+        "url": "https://hh.ru/vacancy/125532366",
+        "salary_from": 0,
+        "salary_to": 0
+    },
+    {
+        "name": "Python-разработчик",
+        "description": "Что мы от тебя хотим: Опыт коммерческой разработки от 3х лет. Уверенные знания <highlighttext>python</highlighttext>; Понимание асинхронности. Опыт работы с...",
+        "url": "https://hh.ru/vacancy/123496183",
+        "salary_from": 0,
+        "salary_to": 0
+    },
+    {
+        "name": "Python-разработчик (junior)",
+        "description": "Имеете опыт написания веб-сервисов на <highlighttext>Python</highlighttext> (FastAPI или Django). Понимаете принципы проектирования БД. Имеете опыт работы в Git. ",
+        "url": "https://hh.ru/vacancy/125977327",
+        "salary_from": 0,
+        "salary_to": 0
+    },
+    {
+        "name": "Python Back-end Разработчик (веб-сервисы) / Python Back-end Developer (web services)",
+        "description": "Уверенное владение <highlighttext>Python</highlighttext> 3.x (2.x). Опыт профессиональной командной разработки проектов на <highlighttext>Python</highlighttext> от 1 года. Опыт работы с...",
+        "url": "https://hh.ru/vacancy/123701555",
+        "salary_from": 0,
+        "salary_to": 0
+    },
+    {
+        "name": "Senior Backend Python Developer",
+        "description": "Опыт разработки на <highlighttext>Python</highlighttext> от 4 лет, участие в проектах направления voIP (SIP, WebRTC). Работа с Postgres, Redis, MySQL. ",
+        "url": "https://hh.ru/vacancy/124491119",
+        "salary_from": 0,
+        "salary_to": 0
+    },
+    {
+        "name": "Python-разработчик (Middle+)",
+        "description": "Наличие опыта коммерческой разработки на <highlighttext>Python</highlighttext> от 4-х лет. Практическое владение асинхронным программированием (asyncio), понимание принципов алгоритмов и объектно...",
+        "url": "https://hh.ru/vacancy/126511892",
+        "salary_from": 0,
+        "salary_to": 0
+    },
+    {
+        "name": "Python разработчик (Automation / E-commerce)",
+        "description": "Уверенное владение <highlighttext>Python</highlighttext> 3.10+ и следит за новыми возможностями языка (мы используем 3.12). Опыт разработки на FastAPI...",
+        "url": "https://hh.ru/vacancy/126322514",
+        "salary_from": 0,
+        "salary_to": 0
+    },
+    {
+        "name": "Инженер-программист Python (Офис, г. Саратов)",
+        "description": "Высшее образование. Навыки программирования на <highlighttext>Python</highlighttext>. Знание архитектуры построения ERP-систем. Готовность вникать в потребности бизнес-пользователей (заказчиков). ",
+        "url": "https://hh.ru/vacancy/126480663",
+        "salary_from": 0,
+        "salary_to": 0
+    },
+    {
+        "name": "Python-разработчик",
+        "description": "Опыт коммерческой backend-разработки на <highlighttext>Python</highlighttext> от 3 лет. Сильный опыт работы с FastAPI. Уверенное владение SQL и опыт работы...",
+        "url": "https://hh.ru/vacancy/126194076",
+        "salary_from": 0,
+        "salary_to": 0
+    },
+    {
+        "name": "Senior Python developer",
+        "description": "Опыт коммерческой разработки на <highlighttext>Python</highlighttext> от 3 лет. Понимание ООП, паттернов проектирования и алгоритмов. Умение работать с асинхронным кодом. ",
+        "url": "https://hh.ru/vacancy/123972920",
+        "salary_from": 0,
+        "salary_to": 0
+    },
+    {
+        "name": "Python-разработчик (Middle/Middle+)",
+        "description": "Знание Kubernetes; Redis; Socket.io. Опыт работы с парсингом. Умение разбираться в чужом коде. Желание вникать в бизнес-процессы компании.",
+        "url": "https://hh.ru/vacancy/126496542",
+        "salary_from": 0,
+        "salary_to": 0
+    },
+    {
+        "name": "Middle Backend Python developer",
+        "description": "Уверенно: PostgreSQL (схемы, индексы, партиции), Redis (кеш/локи/лимиты), асинхронный <highlighttext>Python</highlighttext>. Привычка к тестам, логам, метрикам; ответственность за результат и...",
+        "url": "https://hh.ru/vacancy/126528466",
+        "salary_from": 180000,
+        "salary_to": 230000
+    },
+    {
+        "name": "Backend Python Developer",
+        "description": "3+ года опыта backend-разработки на <highlighttext>Python</highlighttext>. Глубокое понимание REST API design и integration patterns. Знание Git, тестирования и...",
+        "url": "https://hh.ru/vacancy/126013986",
+        "salary_from": 0,
+        "salary_to": 0
+    },
+    {
+        "name": "Python-разработчик",
+        "description": "Опыт коммерческой разработки на <highlighttext>python</highlighttext>. Опыт работы с языковыми моделями (LLM) и их интеграция в бизнес-решения. Опыт работы с...",
+        "url": "https://hh.ru/vacancy/126348312",
+        "salary_from": 190000,
+        "salary_to": 300000
+    },
+    {
+        "name": "Middle backend python-разработчик",
+        "description": "Опыт коммерческой разработки на <highlighttext>Python</highlighttext> — от 3 лет. Уверенный уровень — Middle+. FastAPI — основной фреймворк. Django — дополнительный фреймворк. Уверенная работа с...",
+        "url": "https://hh.ru/vacancy/126435538",
+        "salary_from": 0,
+        "salary_to": 0
+    },
+    {
+        "name": "Senior Python разработчик",
+        "description": "2. Профессиональные навыки. - Отличное знание <highlighttext>Python</highlighttext>, включая asyncio и aiohttp. - Опыт работы с SQL и Linux-системами. - Навыки работы с...",
+        "url": "https://hh.ru/vacancy/125391904",
+        "salary_from": 220000,
+        "salary_to": 350000
+    },
+    {
+        "name": "Middle Python Developer",
+        "description": "AI/LLM: Опыт работы с LangChain, LlamaIndex, LangGraph; умение разрабатывать RAG и мультиагентные системы, знание промпт-инжиниринга. <highlighttext>Python</highlighttext> Backend: Умение...",
+        "url": "https://hh.ru/vacancy/126262114",
+        "salary_from": 0,
+        "salary_to": 0
+    },
+    {
+        "name": "Python Django программист",
+        "description": "Опыт разработки вэб <highlighttext>Python</highlighttext> framework Django , PostGreSQL. - Знание Angular, TypeScript приветствуется. - Желание развиваться. Желательно но не обязательно: знание систем автоматизации...",
+        "url": "https://hh.ru/vacancy/126276589",
+        "salary_from": 50000,
+        "salary_to": 100000
+    },
+    {
+        "name": "Python разработчик",
+        "description": "Опыт коммерческой разработки на <highlighttext>Python</highlighttext> от 6 лет и выше. Опыт построения микросервисной архитектуры для работы с большими объёмами данных. ",
+        "url": "https://hh.ru/vacancy/125933347",
+        "salary_from": 0,
+        "salary_to": 410000
+    },
+    {
+        "name": "Тестировщик-автоматизатор (Python)",
+        "description": "Хорошие знания <highlighttext>Python</highlighttext> (базовые типы и умение работать с ними, циклы, функции). Способность решать несложные алгоритмические задачи. Аналитический склад ума...",
+        "url": "https://hh.ru/vacancy/126527137",
+        "salary_from": 70000,
+        "salary_to": 120000
+    },
+    {
+        "name": "Python-разработчик",
+        "description": "Уверенное владение <highlighttext>Python</highlighttext> 3.8+. Опыт работы с CУБД (MySQL\\Postgres\\Mongo). Опыт работы с Redis. Опыт использования очередей...",
+        "url": "https://hh.ru/vacancy/125910123",
+        "salary_from": 230000,
+        "salary_to": 340000
+    },
+    {
+        "name": "Младший Python-разработчик (Junior Python Developer)",
+        "description": "ИНИЦИАТИВНОСТЬ + ОБУЧАЕМОСТЬ + ЦЕЛЕУСТРЕМЛЕННОСТЬ. Знание HTML, CSS, JS. Знание <highlighttext>Python</highlighttext>. Понимание примитивного кода PHP. Ответственность, внимание к деталям, умение...",
+        "url": "https://hh.ru/vacancy/126083801",
+        "salary_from": 400,
+        "salary_to": 800
+    },
+    {
+        "name": "Разработчик Python Junior+",
+        "description": "СТРОГО ОКОНЧЕННОЕ ВЫСШЕЕ ОБРАЗОВАНИЕ!!! Знание <highlighttext>Python</highlighttext> (библиотеки Pandas, Numpy): Опыт работы не менее 1 года в качестве Data Engineer / Data...",
+        "url": "https://hh.ru/vacancy/126459607",
+        "salary_from": 0,
+        "salary_to": 150000
+    },
+    {
+        "name": "Python-разработчик",
+        "description": "Опыт коммерческой разработки на <highlighttext>Python</highlighttext> от 1 года. Понимание принципов разработки телеграм-ботов (опыт с aiogram, SQLAlchemy приветствуется). ",
+        "url": "https://hh.ru/vacancy/126269360",
+        "salary_from": 114900,
+        "salary_to": 149400
+    },
+    {
+        "name": "Python-разработчик",
+        "description": "Опыт от 2 лет. Умение писать код, оптимизированный под ограниченные аппаратные ресурсы. Умение писать безопасный код (весь код проходит проверки...",
+        "url": "https://hh.ru/vacancy/126012979",
+        "salary_from": 0,
+        "salary_to": 0
+    },
+    {
+        "name": "Программист Python / Екатеринбург",
+        "description": "<highlighttext>Python</highlighttext>. PHP. API. SQL – написание запросов простых и средней сложности. Коммуникабельность, логическое мышление, точность. Способность быстро разобраться в нештатных ситуациях...",
+        "url": "https://hh.ru/vacancy/126225808",
+        "salary_from": 0,
+        "salary_to": 0
+    },
+    {
+        "name": "Python-разработчик",
+        "description": "Опыт использования библиотек для взаимодействия с LLM: LangChain, LangGraph, etc. Опыт работы с фреймворками <highlighttext>Python</highlighttext>: FastAPI/Django/Flask. ",
+        "url": "https://hh.ru/vacancy/125448312",
+        "salary_from": 180000,
+        "salary_to": 180000
+    },
+    {
+        "name": "Junior Python разработчик",
+        "description": "Высшее техническое образование. От 1 года коммерческой разработки в роли <highlighttext>Python</highlighttext>-разработчика. Опыт разработки микросервисов, работа с Docker. ",
+        "url": "https://hh.ru/vacancy/126269728",
+        "salary_from": 0,
+        "salary_to": 0
+    },
+    {
+        "name": "Python developer (Middle)",
+        "description": "Опыт работы на <highlighttext>Python</highlighttext> (Django/FastAPI) от 3+ лет. Опыт разработки REST API. Опыт проектирования и поддержки микросервисной архитектуры. ",
+        "url": "https://hh.ru/vacancy/126025161",
+        "salary_from": 0,
+        "salary_to": 0
+    },
+    {
+        "name": "Python разработчик",
+        "description": "Опыт коммерческой разработки на <highlighttext>Python</highlighttext> от 4 лет. Глубокое знание одного из фреймворков: FastAPI или aiohttp. Опыт работы с PostgreSQL...",
+        "url": "https://hh.ru/vacancy/126416874",
+        "salary_from": 0,
+        "salary_to": 0
+    },
+    {
+        "name": "Python-разработчик (Django, FastAPI)",
+        "description": "Опыт разработки на <highlighttext>Python</highlighttext> 3+ от 3 лет. Хорошее знание Django и FastAPI (можно что-то одно на менее...",
+        "url": "https://hh.ru/vacancy/125971863",
+        "salary_from": 0,
+        "salary_to": 200000
+    },
+    {
+        "name": "Python-разработчик (vControl)",
+        "description": "Опыт коммерческой разработки на <highlighttext>Python</highlighttext> от 3х лет. Опыт разработки REST API на каком-либо из мини-фреймворков (Flask...",
+        "url": "https://hh.ru/vacancy/126483652",
+        "salary_from": 0,
+        "salary_to": 0
+    },
+    {
+        "name": "Python-разработчик",
+        "description": "Опыт в <highlighttext>Python</highlighttext> от 1 до 3 лет — также рассматриваем начинающих с хорошей базой и готовностью к тестовому заданию. ",
+        "url": "https://hh.ru/vacancy/126157322",
+        "salary_from": 50000,
+        "salary_to": 120000
+    },
+    {
+        "name": "Senior Backend Python Developer (+Rust)",
+        "description": "Опыт разработки на <highlighttext>Python</highlighttext> от 4 лет, опыт разработки на Rust. Работа с Postgres, Redis, MySQL. Опыт контейнеризации с использованием...",
+        "url": "https://hh.ru/vacancy/124491651",
+        "salary_from": 0,
+        "salary_to": 0
+    },
+    {
+        "name": "Backend-разработчик в Команду Cloud accounting (Python/Go)",
+        "description": "Опыт работы с Golang и ориентирование в экосистеме. Опыт работы с <highlighttext>Python</highlighttext>, знание экосистемы, популярных библиотек и фреймворков. ",
+        "url": "https://hh.ru/vacancy/126526897",
+        "salary_from": 0,
+        "salary_to": 0
+    },
+    {
+        "name": "Middle Python (ML) Engineer",
+        "description": "Опыт коммерческой разработки на <highlighttext>Python</highlighttext> от 3 лет. Уверенные знания FastAPI и/или Django. Понимание принципов проектирования распределённых систем. ",
+        "url": "https://hh.ru/vacancy/126489345",
+        "salary_from": 150000,
+        "salary_to": 0
+    },
+    {
+        "name": "Программист Python/Go",
+        "description": "Опыт разработки на <highlighttext>Python</highlighttext>/Go от 2 лет. - Уверенное знание стандартных библиотек и популярных фреймворков. - Опыт написания REST API. ",
+        "url": "https://hh.ru/vacancy/126456340",
+        "salary_from": 0,
+        "salary_to": 0
+    },
+    {
+        "name": "Python Developer/Разработчик Python на маркетплейсах",
+        "description": "Уверенное знание Django / DRF, Django ORM. Отличное понимание работы Celery, очередей и фоновых задач. Опыт написания парсеров (например, с использованием...",
+        "url": "https://hh.ru/vacancy/126398549",
+        "salary_from": 0,
+        "salary_to": 0
+    },
+    {
+        "name": "Junior Python разработчик",
+        "description": "Английский язык на уровне чтения технической документации. ️ Владение основами синтаксиса <highlighttext>Python</highlighttext>. ️ Понимание основных структур данных: списки, кортежи, множества, словари. ️ ",
+        "url": "https://hh.ru/vacancy/125979327",
+        "salary_from": 0,
+        "salary_to": 0
+    },
+    {
+        "name": "Python Developer",
+        "description": "Опыт разработки на <highlighttext>Python</highlighttext> от 1 года. Опыт работы в крипто платформах. Глубокое понимание финансовых протоколов (KYC/AML, PCI-DSS...",
+        "url": "https://hh.ru/vacancy/126183030",
+        "salary_from": 120000,
+        "salary_to": 0
+    },
+    {
+        "name": "Специалист (Python и PHP)",
+        "description": "Ищем специалиста с базовым опытом работы в <highlighttext>Python</highlighttext> и PHP, способного выполнять небольшие задачи по написанию и редактированию простого кода...",
+        "url": "https://hh.ru/vacancy/126453661",
+        "salary_from": 0,
+        "salary_to": 0
+    },
+    {
+        "name": "Python-разработчик",
+        "description": "Опыт построения production решений. Хорошее владение <highlighttext>Python</highlighttext>, опыт в работе с <highlighttext>Python</highlighttext>-фреймворком, например, Django, odoo. Готовность изучать и осваивать...",
+        "url": "https://hh.ru/vacancy/126234947",
+        "salary_from": 100000,
+        "salary_to": 150000
+    },
+    {
+        "name": "Python-разработчик",
+        "description": "Уверенные знания <highlighttext>Python</highlighttext> и опыт работы с фреймворками, такими как FastAPI. Опыт проектирования микросервисной архитектуры. Понимание реляционных баз данных. ",
+        "url": "https://hh.ru/vacancy/126367051",
+        "salary_from": 0,
+        "salary_to": 0
+    },
+    {
+        "name": "Backend-разработчик Python",
+        "description": "Опыт работы в аналогичной должности от 1 года. Опыт работы с асинхронным <highlighttext>Python</highlighttext> 3.6-3.10, PostgreSQL, RabbitMQ. ",
+        "url": "https://hh.ru/vacancy/125969517",
+        "salary_from": 0,
+        "salary_to": 0
+    },
+    {
+        "name": "Python-разработчик",
+        "description": "Знание <highlighttext>Python</highlighttext> (библиотеки Pandas, Numpy). Опыт работы не менее 1 года в качестве Data Engineer / Data Analyst / ETL Developer. ",
+        "url": "https://hh.ru/vacancy/126276942",
+        "salary_from": 0,
+        "salary_to": 150000
+    },
+    {
+        "name": "Junior Python разработчик",
+        "description": "Опыт разработки на <highlighttext>Python</highlighttext> (Django/Flask/FastAPI). Знание SQL и опыт работы с реляционными БД. Понимание принципов REST API, WebSockets. ",
+        "url": "https://hh.ru/vacancy/126307468",
+        "salary_from": 90000,
+        "salary_to": 0
+    },
+    {
+        "name": "Python-разработчик",
+        "description": "Коммерческим опытом разработки на <highlighttext>Python</highlighttext> от 3 лет. Опытом работы с фреймворком FastAPI. Знанием и опытом работы с реляционными и...",
+        "url": "https://hh.ru/vacancy/126298959",
+        "salary_from": 0,
+        "salary_to": 0
+    },
+    {
+        "name": "Python-разработчик",
+        "description": "1. Платформа сайта знакомств для локального рынка и международной аудитории. - React на фронте. - С интересом к стартапам и готовностью брать...",
+        "url": "https://hh.ru/vacancy/125964181",
+        "salary_from": 0,
+        "salary_to": 110000
+    },
+    {
+        "name": "Python developer",
+        "description": "Опыт автоматизации web-процессов с использованием Playwright или Selenium. Опыт коммерческой разработки на <highlighttext>Python</highlighttext> от 3-х лет. ",
+        "url": "https://hh.ru/vacancy/124435842",
+        "salary_from": 0,
+        "salary_to": 0
+    },
+    {
+        "name": "Аналитик Power BI (Python / SQL)",
+        "description": "Знания Power BI, включая создание и оптимизацию запросов DAX и M, моделирование данных. Программирование на языке <highlighttext>Python</highlighttext>. Опыт проектирования и...",
+        "url": "https://hh.ru/vacancy/126223633",
+        "salary_from": 0,
+        "salary_to": 0
+    },
+    {
+        "name": "Преподаватель на курс по Python разработке",
+        "description": "Опыт работы с <highlighttext>Python</highlighttext> не менее 2 лет. Опыт работы с базами данных (PostgreSQL или MySQL). Отличное владение синтаксисом <highlighttext>Python</highlighttext>. ",
+        "url": "https://hh.ru/vacancy/126518572",
+        "salary_from": 0,
+        "salary_to": 4000000
+    },
+    {
+        "name": "Python Backend (junior+/middle) разработчик",
+        "description": "1. Опыт работы с <highlighttext>Python</highlighttext>. - Уверенное знание языка <highlighttext>Python</highlighttext>. - Опыт работы с фреймворками (например, Django, Flask, FastAPI). 2. ",
+        "url": "https://hh.ru/vacancy/125688207",
+        "salary_from": 8000000,
+        "salary_to": 15000000
+    },
+    {
+        "name": "Python junior/middle разработчик",
+        "description": "Опыт коммерческой разработки на <highlighttext>Python</highlighttext>. Знание и опыт работы с PostgreSQL или другими СУБД. Уверенное владение Git, опыт работы с...",
+        "url": "https://hh.ru/vacancy/125976319",
+        "salary_from": 90000,
+        "salary_to": 130000
+    },
+    {
+        "name": "Python Developer",
+        "description": "Опыт создания и сопровождения <highlighttext>python</highlighttext> пакетов. Опыт в применении аннотаций типов в <highlighttext>Python</highlighttext>. Знание <highlighttext>python</highlighttext> toolset (pip, poetry, pyproject, mypy...",
+        "url": "https://hh.ru/vacancy/126054919",
+        "salary_from": 300000,
+        "salary_to": 0
+    },
+    {
+        "name": "Python-разработчик (Направление ML)",
+        "description": "Хорошее знание <highlighttext>Python</highlighttext> (стандартные и ML библиотеки, умение применять ООП). Опыт работы с фреймворками для web-разработки, умение работать с...",
+        "url": "https://hh.ru/vacancy/126510004",
+        "salary_from": 0,
+        "salary_to": 0
+    },
+    {
+        "name": "BE (Python) Engineer",
+        "description": "Strong proficiency in <highlighttext>Python</highlighttext> and its ecosystem. Hands-on experience building APIs with a modern <highlighttext>Python</highlighttext> web framework, preferably FastAPI. ",
+        "url": "https://hh.ru/vacancy/126487069",
+        "salary_from": 0,
+        "salary_to": 1250000
+    },
+    {
+        "name": "Python Developer (ЭДО)",
+        "description": "Понимание работы unix-based ОС и Docker. Уверенное владение <highlighttext>Python</highlighttext> (3.6+) и pytest. Опыт работы с MongoDB. ",
+        "url": "https://hh.ru/vacancy/126378340",
+        "salary_from": 0,
+        "salary_to": 0
+    },
+    {
+        "name": "Python-разработчик",
+        "description": "Опыт работы с Flask, FastAPI и других популярных <highlighttext>Python</highlighttext>-фреймворков. ​​​​​​Опыт использования технологий Kafka, Cassandra, Clickhouse, Redis, Elasticsearch. ",
+        "url": "https://hh.ru/vacancy/126114471",
+        "salary_from": 0,
+        "salary_to": 0
+    },
+    {
+        "name": "Python разработчик",
+        "description": "4+ лет коммерческого опыта разработки на <highlighttext>Python</highlighttext>. 3+ года работы с Django + DRF. Уверенное владение SQL и...",
+        "url": "https://hh.ru/vacancy/126094772",
+        "salary_from": 0,
+        "salary_to": 0
+    },
+    {
+        "name": "Python-разработчик",
+        "description": "Ты уверенно владеешь <highlighttext>Python</highlighttext>, знаешь pandas, requests, telebot и можешь быстро осваивать новые инструменты. Умеешь эффективно взаимодействовать с командами через...",
+        "url": "https://hh.ru/vacancy/125722929",
+        "salary_from": 100000,
+        "salary_to": 130000
+    },
+    {
+        "name": "Python-разработчик (middle)",
+        "description": "Опыт работы в аналогичной должности от трех лет. Экспертное знание <highlighttext>Python</highlighttext>. Опыт работы с Django\\Fastapi. Владение ORM (SQLAlchemy\\Django...",
+        "url": "https://hh.ru/vacancy/125687259",
+        "salary_from": 0,
+        "salary_to": 0
+    },
+    {
+        "name": "Python-разработчик (разработка и интеграция ML cервисов)",
+        "description": "Уверенное владение <highlighttext>Python</highlighttext>, опыт разработки микро-сервисов. Хорошее знание FastAPI или Flask. Понимание асинхронного и многопроцессного программирования (asyncio, multiprocessing). ",
+        "url": "https://hh.ru/vacancy/126294136",
+        "salary_from": 0,
+        "salary_to": 0
+    },
+    {
+        "name": "Python/Selenium разработчик / Специалист по веб-скрапингу",
+        "description": "Умеете разрабатывать парсеры (<highlighttext>Python</highlighttext> Selenium, Scrapy, Beautiful Soup, requests). Умеете обходить защиты веб-сайтов с помощью парсеров, такие как CAPTCHA...",
+        "url": "https://hh.ru/vacancy/126486854",
+        "salary_from": 1000,
+        "salary_to": 0
+    },
+    {
+        "name": "Junior DevOps / Python backend engineer",
+        "description": "Интерес к DevOps и желание развиваться именно в этой сфере. Знание <highlighttext>Python</highlighttext> на уровне написания простых сервисов, скриптов. ",
+        "url": "https://hh.ru/vacancy/125483778",
+        "salary_from": 150000,
+        "salary_to": 300000
+    },
+    {
+        "name": "Python Backend Developer (CRM-проект)",
+        "description": "Ключевые навыки: Будет плюсом. Опыт в проектировании и оптимизации баз данных (PostgreSQL). Знание библиотеки Pyrogram (разработка Telegram-ботов и сервисов). ",
+        "url": "https://hh.ru/vacancy/126295411",
+        "salary_from": 140000,
+        "salary_to": 150000
+    },
+    {
+        "name": "Python разработчик",
+        "description": "Коммерческий опыт разработки на <highlighttext>Python</highlighttext> от 3 лет. Опыт работы с <highlighttext>Python</highlighttext>-фреймворками (Django/ Flask/ Pyramid/ FastAPI и др.). ",
+        "url": "https://hh.ru/vacancy/124075153",
+        "salary_from": 0,
+        "salary_to": 0
+    },
+    {
+        "name": "Python developer (middle, middle+)",
+        "description": "Опыт коммерческой разработки последние 3 года на <highlighttext>Python</highlighttext>/Django. Отличное знание фреймворка django версии не ниже 3 (ORM, формы, построение...",
+        "url": "https://hh.ru/vacancy/126073718",
+        "salary_from": 0,
+        "salary_to": 0
+    },
+    {
+        "name": "Middle Python Developer (торговые боты)",
+        "description": "Опыт в <highlighttext>Python</highlighttext>: Опыт коммерческой разработки на <highlighttext>Python</highlighttext> от 3 лет. Асинхронность (AsyncIO): Глубокое понимание и уверенный опыт работы с...",
+        "url": "https://hh.ru/vacancy/126369189",
+        "salary_from": 2500,
+        "salary_to": 0
+    },
+    {
+        "name": "Разработчик Python/С++",
+        "description": "Задачи искусственного интеллекта и больших данных. Опыт коммерческой разработки <highlighttext>Python</highlighttext>. Отличная математическая и физическая базы. Опыт решения задач дискретной оптимизации. ",
+        "url": "https://hh.ru/vacancy/126446070",
+        "salary_from": 0,
+        "salary_to": 0
+    },
+    {
+        "name": "Python-разработчик (scraping)",
+        "description": "Знание фреймворка Scrapy. Опыт коммерческой разработки на <highlighttext>Python</highlighttext> от 3 лет (Poetry, PyTest). Владение асинхронными клиентскими библиотеками (asyncio, httpx). ",
+        "url": "https://hh.ru/vacancy/125403556",
+        "salary_from": 0,
+        "salary_to": 250000
+    },
+    {
+        "name": "Python-разработчик",
+        "description": "Опыт концептуального построения инфраструктуры и выбора инструментов. ️ Опыт коммерческой разработки на <highlighttext>Python</highlighttext> от 3 лет! ️ Опыт работы с инструментами бэкенда...",
+        "url": "https://hh.ru/vacancy/125963099",
+        "salary_from": 5000,
+        "salary_to": 8000
+    },
+    {
+        "name": "Middle | Strong Middle Python developer (Kyrgyzstan)",
+        "description": "Опыт построения высоконагруженных финансовых/трейдинговых систем (FinTech | Web3). Практические навыки оптимизации и профилирования <highlighttext>Python</highlighttext>-кода для повышения производительности. ",
+        "url": "https://hh.ru/vacancy/126367031",
+        "salary_from": 1500,
+        "salary_to": 0
+    },
+    {
+        "name": "Программист-разработчик Python",
+        "description": "Опыт коммерческой разработки на <highlighttext>Python</highlighttext> от 2-х лет. Инженерно-техническое образование. Знание SQL и ORM. Опыт работы с СУБД...",
+        "url": "https://hh.ru/vacancy/126398114",
+        "salary_from": 200000,
+        "salary_to": 0
+    },
+    {
+        "name": "Python-разработчик (Asset management)",
+        "description": "Опыт автоматизации/написания скриптов на <highlighttext>Python</highlighttext>. Понимание кода на C++. Глубокое знание того, как устроен сам <highlighttext>Python</highlighttext>. Глубокое знание одной...",
+        "url": "https://hh.ru/vacancy/126392730",
+        "salary_from": 0,
+        "salary_to": 0
+    },
+    {
+        "name": "Middle+/Senior Python Developer",
+        "description": "Опыт коммерческой разработки от 4–5 лет. Отличное знание <highlighttext>Python</highlighttext>, Django, DRF. Опыт работы с PostgreSQL, Redis, Celery. ",
+        "url": "https://hh.ru/vacancy/126286477",
+        "salary_from": 0,
+        "salary_to": 0
+    },
+    {
+        "name": "ML-Python разработчик (NLP)",
+        "description": "Опыт работы более 2-х лет в качестве <highlighttext>Python</highlighttext>-разработчика. Опыт работы с NLP-моделями не менее 1 года. ",
+        "url": "https://hh.ru/vacancy/126449816",
+        "salary_from": 0,
+        "salary_to": 0
+    },
+    {
+        "name": "Python Developer",
+        "description": "Умеешь писать читабельный код. Имеешь опыт работы с разными серверами баз данных. Знаешь, как настроить среду для локальной разработки. ",
+        "url": "https://hh.ru/vacancy/125318012",
+        "salary_from": 0,
+        "salary_to": 0
+    },
+    {
+        "name": "Backend Python Developer (Middle+/Senior)",
+        "description": "Опыт разработки на <highlighttext>Python</highlighttext> от 3 лет (Middle+) или от 5 лет (Senior). Обязательное условие: коммерческий опыт в финтехе (банки...",
+        "url": "https://hh.ru/vacancy/125345464",
+        "salary_from": 0,
+        "salary_to": 0
+    },
+    {
+        "name": "Python-разработчик (middle, middle+)",
+        "description": "Уверенное владение <highlighttext>Python</highlighttext> 3. Опыт разработки Telegram-ботов (знание библиотек aiogram, Telethon и TelegramBotAPI). Уверенное владение разработкой backend-части сайта...",
+        "url": "https://hh.ru/vacancy/126267864",
+        "salary_from": 0,
+        "salary_to": 0
+    },
+    {
+        "name": "Backend-разработчик (Python, FastAPI)",
+        "description": "Опыт работы от 2 лет с <highlighttext>Python</highlighttext>. Отличное знание FastAPI. Уверенные навыки работы с PostgreSQL и SQLAlchemy. Опыт написания unit...",
+        "url": "https://hh.ru/vacancy/126407691",
+        "salary_from": 0,
+        "salary_to": 0
+    },
+    {
+        "name": "Backend-разработчик (golang/python)",
+        "description": "Высшее образование (в сфере ИТ или техническое). Опыт продуктовой разработки на golang от 2-х лет. Общий опыт продуктовой backend...",
+        "url": "https://hh.ru/vacancy/126370141",
+        "salary_from": 300000,
+        "salary_to": 0
+    },
+    {
+        "name": "Аналитик данных (Python, SQL)",
+        "description": "...обработки данных и составления отчётов, автоматизации бизнес-процессов. Уверенный пользователь <highlighttext>Python</highlighttext>, SQL, VBA, MS Office (Word, Excel, PowerPoint), BI-системы...",
+        "url": "https://hh.ru/vacancy/126444586",
+        "salary_from": 0,
+        "salary_to": 0
+    },
+    {
+        "name": "Junior Python-разработчик",
+        "description": "Хорошее знание <highlighttext>Python</highlighttext> 3: понимание принципов работы REST API, умение разбирать структуру запросов и ответов, умение читать чужой код. ",
+        "url": "https://hh.ru/vacancy/126031777",
+        "salary_from": 0,
+        "salary_to": 0
+    },
+    {
+        "name": "Python/ django разработчик (IT компания)",
+        "description": "Глубокие знания в следующих языках и технологиях: Уверенное умение работать с Docker/Docker compose. Знание базовых алгоритмов и структур данных. ",
+        "url": "https://hh.ru/vacancy/126417103",
+        "salary_from": 0,
+        "salary_to": 0
+    },
+    {
+        "name": "Python-разработчик (Django)",
+        "description": "<highlighttext>Python</highlighttext>3. Django, DRF, (Flask, FastAPI опционально), PostgreSQL. HTML/CSS/JS (бога фронтенда не ищем, но хорошее понимание и возможность...",
+        "url": "https://hh.ru/vacancy/125623152",
+        "salary_from": 0,
+        "salary_to": 0
+    },
+    {
+        "name": "Python Backend разработчик",
+        "description": "Опыт работы с <highlighttext>Python</highlighttext> и фреймворками Django и Django Rest. Понимание принципов разработки RESTful API. Опыт работы с Yandex Cloud...",
+        "url": "https://hh.ru/vacancy/126169430",
+        "salary_from": 150000,
+        "salary_to": 0
+    },
+    {
+        "name": "Junior Python developer",
+        "description": "Уверенное знание <highlighttext>Python</highlighttext> 3.x. Опыт работы с Django и Django REST Framework. Понимание принципов SOLID, KISS, DRY и интерес...",
+        "url": "https://hh.ru/vacancy/125710414",
+        "salary_from": 0,
+        "salary_to": 0
+    },
+    {
+        "name": "Middle - python - разработчик",
+        "description": "Уверенное знание <highlighttext>Python</highlighttext> и SQL. Опыт работы с PostgreSQL, ClickHouse. Понимание микросервисной архитектуры, REST API. Опыт обработки и нормализации документов...",
+        "url": "https://hh.ru/vacancy/125933344",
+        "salary_from": 0,
+        "salary_to": 150000
+    },
+    {
+        "name": "Middle Python Developer",
+        "description": "Техническое образование или эквивалентный практический опыт. Хороший опыт разработки на <highlighttext>Python</highlighttext>. Опыт разработки веб-приложений. Не понаслышке знать про asyncio. ",
+        "url": "https://hh.ru/vacancy/126305716",
+        "salary_from": 0,
+        "salary_to": 4500
+    },
+    {
+        "name": "Junior/Middle Разработчик Python (офис)",
+        "description": "Высшее техническое образование. Знание <highlighttext>Python</highlighttext> (библиотеки Pandas, Numpy). Опыт работы не менее 1 года в качестве Data Engineer / Data Analyst...",
+        "url": "https://hh.ru/vacancy/126321143",
+        "salary_from": 0,
+        "salary_to": 0
+    },
+    {
+        "name": "PHP/Python-разработчик (Bitrix24 и Telegram)",
+        "description": "Владение <highlighttext>Python</highlighttext> от 3.10. Опыт работы с Telegram API / Опыт работы с библиотеками aiogram/telethon. Опыт работы и интеграций...",
+        "url": "https://hh.ru/vacancy/126468824",
+        "salary_from": 40000,
+        "salary_to": 70000
+    },
+    {
+        "name": "Backend Python Developer (VISION)",
+        "description": "Реализовывать фоновые пайплайны на Celery и Redis (очереди, кэш, ретраи, идемпотентность). Стек / технологии. Опыт с FastAPI и SQLAlchemy 2.0...",
+        "url": "https://hh.ru/vacancy/126149363",
+        "salary_from": 500,
+        "salary_to": 600
+    },
+    {
+        "name": "Junior+ Backend разработчик (Node.js / Python → Golang, LLM-продукты)",
+        "description": "...GitLab CI/CD и др. Знание основных архитектурных паттернов, понимание масштабируемости и отказоустойчивости приложений. Знание любого языка программирования (например <highlighttext>Python</highlighttext>).",
+        "url": "https://hh.ru/vacancy/126358099",
+        "salary_from": 60000,
+        "salary_to": 0
+    },
+    {
+        "name": "Разработчик Python",
+        "description": "Опыт разработки на <highlighttext>Python</highlighttext> 3.6+ от 3-х лет. Опыт работы с Git. Опыт с микросервисной архитектурой. ",
+        "url": "https://hh.ru/vacancy/87838855",
+        "salary_from": 200000,
+        "salary_to": 287000
+    },
+    {
+        "name": "Python разработчик (Django+FastAPI)",
+        "description": "Опыт работы с <highlighttext>Python</highlighttext> от 5 лет. Опыт работы с Django. Опыт работы с FastAPI. Понимание принципов чистого кода и...",
+        "url": "https://hh.ru/vacancy/126417417",
+        "salary_from": 0,
+        "salary_to": 360000
+    },
+    {
+        "name": "Python-разработчик",
+        "description": "Опыт коммерческой работы с <highlighttext>Python</highlighttext> от 1 года. Уверенные знания Django и FastAPI. Опыт работы с MySQL и ClickHouse. ",
+        "url": "https://hh.ru/vacancy/125889247",
+        "salary_from": 0,
+        "salary_to": 0
+    },
+    {
+        "name": "Python-разработчик",
+        "description": "Инициативность в поиске решения задач. Опыт разработки на языке <highlighttext>Python</highlighttext> с фреймворком Django. Понимание принципов ООП и SOLID. ",
+        "url": "https://hh.ru/vacancy/125702444",
+        "salary_from": 50000,
+        "salary_to": 100000
+    },
+    {
+        "name": "Аналитик данных Python",
+        "description": "Отличные знания <highlighttext>Python</highlighttext>. Умение работать с большим объемом информации.",
+        "url": "https://hh.ru/vacancy/126422917",
+        "salary_from": 30000,
+        "salary_to": 0
+    },
+    {
+        "name": "Python-разработчик (VoIP)",
+        "description": "Опыт разработки на <highlighttext>Python</highlighttext> 3.x, понимание асинхронного программирования, знание современных фреймворков (FastAPI/Django) и инструментов тестирования (pytest, mypy, flake...",
+        "url": "https://hh.ru/vacancy/126482627",
+        "salary_from": 0,
+        "salary_to": 0
+    },
+    {
+        "name": "Middle Python разработчик (Django)",
+        "description": "Опыт коммерческой разработки от 2 лет на <highlighttext>Python</highlighttext>. Опыт коммерческой работы с Django;. Опыт работы с СУБД PostgreSQL. ",
+        "url": "https://hh.ru/vacancy/126445487",
+        "salary_from": 0,
+        "salary_to": 0
     }
 ]
