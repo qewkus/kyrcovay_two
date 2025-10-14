@@ -1,3 +1,4 @@
+import time
 from abc import ABC, abstractmethod
 
 import requests
@@ -47,6 +48,7 @@ class GetApiHH(AbstractGetApi):
     def get_vacancy_from_api(self, keyword):
         self.__params['text'] = keyword
         self.__params['page'] = 0
+        self.__vacancies = []
         while self.__params.get('page') != 20:
             data = self.__get_api()
             if not data or "items" not in data:
@@ -54,12 +56,16 @@ class GetApiHH(AbstractGetApi):
             filter_vacancys = [item for item in data.get("items") if keyword.lower() in item["name"].lower()]
             self.__vacancies.extend(filter_vacancys)
             self.__params['page'] += 1
+            time.sleep(0.3)
         return self.__vacancies
 
 
-if __name__ == '__main__':
-
-    parser = GetApiHH()
-    keyword = "Тестировщик"
-    vacancys = parser.get_vacancy_from_api(keyword)
-    print(vacancys)
+# if __name__ == '__main__':
+#
+#     parser = GetApiHH()
+#     keyword = "Тестировщик"
+#     vacancys = parser.get_vacancy_from_api(keyword)
+#     print(vacancys)
+#     print(f"Найдено вакансий: {len(vacancys)}")
+#     for vacancy in vacancys[:5]:  # Показываем первые 5 вакансий
+#         print(f"- {vacancy['name']}")
